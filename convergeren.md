@@ -4,7 +4,7 @@ In deze opdracht ga ik samenvatten hoe de vorige periodes waren, en hoe de opkom
 ***
 Scroll door de navigatie heen.
 
-[Verzamenel van informatie]()
-[structuren]()
-[Divergeren]()
-[convergeren]()
+* [Verzamenel van informatie]()
+* [structuren]()
+* [Divergeren]()
+* [convergeren]()
