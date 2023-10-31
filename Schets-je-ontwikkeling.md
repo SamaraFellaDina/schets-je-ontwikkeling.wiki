@@ -8,6 +8,7 @@ Hierboven zie je de schets die het uiteindelijk is geworden. Per kolom ben ik me
 * Wat vind jij belangrijk?
 * Wat wil je leren?
 * Wat heb je allemaal geleerd?
+
 Ik ben erg diep ingegaan op de periodes, sinds er veel is veranderd de afgelopen maanden. Ik heb dus bij alles wel iets weten in te vullen.
 
 
