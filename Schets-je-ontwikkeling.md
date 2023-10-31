@@ -79,7 +79,7 @@ Voor de typografie heb ik drie groottes gekozen. Er staan in het roze nog aantek
 ### Kleurenpalet
 Ook werd werd er gezegd dat er een kleurenpalet moet zijn, deze moet uit twee kleuren bestaan. Ik heb twee kleuren gekozen die complimentair van elkaar staan. Namelijk paars & geel
 
-<img width="auto" alt="screenshot website funda sp2" src="https://www.rtlnieuws.nl/sites/default/files/content/images/2022/11/16/iStock-485614339.jpg?itok=J4KvheQl&width=2000&height=2000&impolicy=semi_dynamic"><br>
+<img width="200" alt="screenshot website funda sp2" src="https://www.rtlnieuws.nl/sites/default/files/content/images/2022/11/16/iStock-485614339.jpg?itok=J4KvheQl&width=2000&height=2000&impolicy=semi_dynamic"><br>
 
 Ik had het nog even gechecked, maar deze kleuren die staan tegenover elkaar, wat ze complimentair maken. 
 
