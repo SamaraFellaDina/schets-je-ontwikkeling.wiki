@@ -72,7 +72,7 @@ Voor de typografie heb ik drie groottes gekozen. Er staan in het roze nog aantek
   * geen kapitalen
   * Voor gesprekken & platte tekst
 
-Hier kan je een voorbeeld zien hoe de typografische hierarchie in elkaar zit
+#### het voorbeeld van de typografie
 
 <img width="auto" alt="screenshot website funda sp2" src="https://i.imgur.com/9Umx5Hk.png"><br>
 
