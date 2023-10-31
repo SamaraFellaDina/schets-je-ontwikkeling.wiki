@@ -2,9 +2,9 @@ In deze opdracht ga ik samenvatten hoe de vorige periodes waren, en hoe de opkom
 
 
 ***
-Scroll door de navigatie heen.
+# Scroll door de navigatie heen.
 
-* [Verzamenel van informatie]()
+* [Verzamelen van informatie]()
 * [structuren]()
 * [Divergeren]()
 * [convergeren]()
