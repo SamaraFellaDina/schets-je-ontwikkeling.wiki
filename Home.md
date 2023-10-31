@@ -5,7 +5,7 @@ In deze opdracht ga ik samenvatten hoe de vorige periodes waren, en hoe de opkom
 ***
 # Scroll door de navigatie heen.
 
-* [Verzamelen van informatie]()
-* [structuren]()
-* [Divergeren]()
-* [convergeren]()
+* [Verzamelen van informatie](https://github.com/SamaraFellaDina/schets-je-ontwikkeling/wiki/Schets-je-ontwikkeling#verzamelen-van-informatie)
+* [structuren](https://github.com/SamaraFellaDina/schets-je-ontwikkeling/wiki/Schets-je-ontwikkeling#structureren)
+* [Divergeren](https://github.com/SamaraFellaDina/schets-je-ontwikkeling/wiki/Schets-je-ontwikkeling#divergeren)
+* [convergeren](https://github.com/SamaraFellaDina/schets-je-ontwikkeling/wiki/Schets-je-ontwikkeling#convergeren)
