@@ -38,3 +38,49 @@ Ik zal even formuleren wat deze metaforen beschrijven.
   * hahah, het werd al bij de voorbeelden genoemd in de briefing van FDND. Ik wou specifiek ingaan op het onderwerp natuurramp. De afgelopen periode was erg rommelig voor mij, maar nu gaat het eindelijk een stuk beter en merk ik dat ik grote stappen heb gezet. Daarom _"Na regen komt zonneschijn"_
 
 # Convergeren
+Hier ga ik wellicht echt een verhaal maken van dit allemaal. Eerst is het handig om een soort styleguide te hebben die een aantal regels geeft over de vormgeving. Daarnaast is het goed om te kijken naar het verhaal. Wat wil je vertellen? 
+
+## styleguide
+In deze styleguide worden er naar de volgende dingen gekeken:
+* De typografie: Wat voor vormgeving gebruik je voor welke informatie?
+* een kleurenpalet
+* visuele hierarchie
+
+<img width="auto" alt="screenshot website funda sp2" src="https://i.imgur.com/rLHb1aM.jpg"><br>
+
+
+### typografie
+Voor de typografie heb ik drie groottes gekozen. Er staan in het roze nog aantekeningen in de afbeelden, maar ik zal ze nog een keer opschrijven sinds ze niet erg duidelijk lijken. 
+
+<img width="auto" alt="screenshot website funda sp2" src="https://i.imgur.com/qZzMjrA.png"><br>
+
+* Bij het onderdeel *L* staat het volgende:
+  * Het moet in kapitalen
+  * Het is dikgedrukt
+  * Word gebruikt voor dingen als titels en eventueel om heel hard geschreeuw uit te beelden. Zoals hieronder bijvoorbeeld is gedaan
+
+<img width="300" alt="screenshot website funda sp2" src="https://image.jimcdn.com/app/cms/image/transf/dimension=586x10000:format=jpg/path/s9bb08cdd5e885604/image/i5062722315af13e5/version/1526991769/image.jpg"><br>
+
+* Bij het onderdeel *M* staat het volgende:
+  * geen kapitalen
+  * medium gedrukt
+  * Voor geschreeuw wat minder hard uitgedrukt hoeft te worden
+  * Voor kleine vermeldingen
+
+* Bij het onderdeel *S* staat het volgende:
+  * Dungedrukt
+  * geen kapitalen
+  * Voor gesprekken & platte tekst
+
+Hier kan je een voorbeeld zien hoe de typografische hierarchie in elkaar zit
+
+<img width="auto" alt="screenshot website funda sp2" src="https://i.imgur.com/9Umx5Hk.png"><br>
+
+
+
+
+
+### Kleurenpalet
+### Visuele hierarchie
+
+## Het verhaal
