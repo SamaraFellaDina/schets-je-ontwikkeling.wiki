@@ -104,5 +104,5 @@ Welk verhaal wil ik visualiseren. In onderdeel [convergeren](https://github.com/
 Na wat denken heb ik gekozen voor de metafoor met de natuurramp. Het verhaal gaat als volgende. 
 > Een meisje zit te zonnen aan het strand, lekker te genieten. Waarna het ineens heel erg hard gaat regenen en overstromen. Zij schuilt ergens tot veiligheid. Waaruit blijkt dat het weer word gebasseerd van haar eigen gedachtes. De regen en overstroming is een metafoor voor haar eigen gedachtes. Ze maakt uiteindelijk de realisatie dat ze niet van water is en besluit om door het onweer te lopen. Met dat ze die beslissing maakt, word all het harde weer eindelijk regen. Niet leuk weer, maar je kan er mee leven. Met als einde loopt ze door het weer weg, gevochten voor haar eigen angsten. 
 
-<img width="200" alt="screenshot website funda sp2" src="https://i.imgur.com/cwJa4dq.jpg"><br>
+<img width="auto" alt="screenshot website funda sp2" src="https://i.imgur.com/cwJa4dq.jpg"><br>
 
